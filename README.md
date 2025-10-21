@@ -1,2 +1,28 @@
-# full-mode-kit
+# Full mode kit
 A mode kit of all Text Forge code editor modes
+
+---
+
+This repository is a place to release a complete pack of all official and trusted [Text Forge](https://text-forge.github.io/docs) modes for who want complete setup in one file. Please check releases for latest pack, download `full-kit.tfmode` file and install it with **Settings > Mode Manager > Import Mode / Mode Kit** option in Text Forge, then you can use all pack contents that you can see in release notes.
+
+# Kit Content
+- [Official Web Mode Kit](https://github.io/text-forge/web-mode-kit)
+  - HTML
+  - CSS
+  - JavaScript
+  - JSON
+  - Markdown
+- [Official GDScript Mode](https://github.com/text-forge/gdscript-mode)
+- [Official CSV Mode](https://github.com/text-forge/csv-mode)
+- [Official INI Mode](https://github.com/text-forge/ini-mode)
+- [Official Python Mode](https://github.com/text-forge/python-mode)
+- [Official Rust Mode](https://github.com/text-forge/rust-mode)
+- [Official SVG Mode](https://github.com/text-forge/svg-mode)
+
+# Add Mode To Kit
+
+If you want to add a new mode to this kit releases, please open an issue and tell us about that mode.
+
+# Report Outdated Content
+
+If you noticedd about new release of each kit modes, please open an issue and report it.
