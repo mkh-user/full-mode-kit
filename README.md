@@ -1,6 +1,8 @@
 # Full mode kit
 A mode kit of all Text Forge code editor modes
 
+[![Static Badge](https://img.shields.io/badge/available_on-marketplace-brightgreen)](https://text-forge.github.io/marketplace)
+
 ---
 
 This repository is a place to release a complete pack of all official and trusted [Text Forge](https://text-forge.github.io/docs) modes for who want complete setup in one file. Please check releases for latest pack, download `full-kit.tfmode` file and install it with **Settings > Mode Manager > Import Mode / Mode Kit** option in Text Forge, then you can use all pack contents that you can see in release notes.
@@ -18,6 +20,7 @@ This repository is a place to release a complete pack of all official and truste
 - [Official Python Mode](https://github.com/text-forge/python-mode)
 - [Official Rust Mode](https://github.com/text-forge/rust-mode)
 - [Official SVG Mode](https://github.com/text-forge/svg-mode)
+- Official PlainText Mode (Internal)
 
 # Add Mode To Kit
 
