@@ -21,6 +21,7 @@ This repository is a place to release a complete pack of all official and truste
 - [Official Rust Mode](https://github.com/text-forge/rust-mode)
 - [Official SVG Mode](https://github.com/text-forge/svg-mode)
 - Official PlainText Mode (Internal)
+- [Official XML Mode](https://github.com/text-forge/xml-mode)
 
 # Add Mode To Kit
 
